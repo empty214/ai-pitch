@@ -301,13 +301,13 @@ footer { padding: 32px 0 56px; border-top: 1px solid var(--line); color: var(--m
     box.className = 'clipbox';
     var v = document.createElement('video');
     v.controls = true; v.playsInline = true; v.muted = true; v.preload = 'metadata'; v.src = src;
-    v.setAttribute('aria-label', 'A one minute video overview of the AI Workshop idea, made by the tool from one source text');
+    v.setAttribute('aria-label', 'AI-generated one minute video overview of the AI Workshop idea, made by NotebookLM from one source text');
     var hint = document.createElement('p');
     hint.className = 'cap';
     hint.textContent = 'Plays without sound at first. Use the speaker icon on the player to hear it. It has captions.';
     var credit = document.createElement('p');
     credit.className = 'cap';
-    credit.textContent = 'Made with: NotebookLM (now Gemini Notebook), from one source text written with Claude. Mark reviewed the script outline before it was made. The narration, captions and visuals were made by the tool itself.';
+    credit.textContent = 'AI-generated video. Made with: NotebookLM (now Gemini Notebook), from one source text written with Claude. Mark reviewed the script outline before it was made. The narration, captions and visuals were made by the tool itself.';
     v.addEventListener('volumechange', function () { hint.hidden = !v.muted; });
     box.appendChild(v); box.appendChild(hint); box.appendChild(credit);
     if ('IntersectionObserver' in window && !reduce) {
